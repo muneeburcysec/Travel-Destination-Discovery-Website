@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Travel & Tourism Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo"><i class="fa-solid fa-compass"></i> Wanderlust</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <div class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        
+    </nav>
+
+    <!-- Hero / Landing Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Explore The World's Hidden Gems</h1>
+            <p>Discover incredible destinations, plan your dream trips, and create unforgettable memories.</p>
+            <a href="#destinations" class="cta-btn">Explore Destinations</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section">
+        <h2 class="section-title">Travel Categories</h2>
+        <div class="category-buttons">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="Beaches">Beaches</button>
+            <button class="filter-btn" data-category="Mountains">Mountains</button>
+            <button class="filter-btn" data-category="Historical">Historical</button>
+            <button class="filter-btn" data-category="Adventure">Adventure</button>
+        </div>
+    </section>
+
+    <!-- Featured / All Destinations Section -->
+    <section id="destinations" class="section">
+        <h2 class="section-title">Popular Destinations</h2>
+        
+        <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search destination or country...">
+        </div>
+
+        <div class="destination-grid" id="destinationGrid">
+            <!-- Dynamic JavaScript Content Will Render Here -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="about-container">
+            <h2>About Wanderlust</h2>
+            <p>Wanderlust is designed to connect travelers with extraordinary places. Whether you are looking for serene beaches, majestic mountains, or rich historical experiences, we bring destination discovery right to your screen.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Wanderlust Platform. Built for Codiora House Internship.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
